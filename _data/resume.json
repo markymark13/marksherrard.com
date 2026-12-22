@@ -19,7 +19,7 @@
       "highlights": [
         "0-to-1: Launched a home energy rebates product in about 8 months, first to market with the required U.S. Department of Energy integration, and grew it to seven-figure ARR across several states",
         "New markets: Led expansion from housing vouchers into multifamily and public housing, and delivered major HUD rule changes (HOTMA, NSPIRE)",
-        "Pricing and go-to-market: Designed pricing for an affordable housing pilot and set up a cross-functional launch process with Product, Engineering, Marketing, Training, and Support",
+        "Pricing and go-to-market: Designed pricing for an affordable housing pilot, held off on pricing a new feature until usage data supported it, and set up a cross-functional launch process with Product, Engineering, Marketing, Training, and Support",
         "Customer discovery: Turned one client's requests into a signed contract for features other customers can use, and combined loan needs from six customers into one roadmap",
         "AI workflow: Cut idea-to-prototype time from about two weeks to a few hours with Granola, Claude, and Lovable. Experts and customers still review the output",
         "People leadership: Managed up to 5 PMs, hired three, promoted two, created career levels, and chaired Product Council with executives and investors",
@@ -48,7 +48,7 @@
       "highlights": [
         "Led development of an order management system connecting domestic and international warehouses, handling 300K+ orders and cutting average time-to-ship by about 40%",
         "Launched an enterprise warehouse management system, integrated through API, SFTP, and XML",
-        "Launched a feature that cut customers' average time to first send by about a third",
+        "Launched a feature that improved customer activation, cutting average time to first send by about a third",
         "Integrated Shopify checkout for end-to-end fulfillment of third-party products"
       ]
     },

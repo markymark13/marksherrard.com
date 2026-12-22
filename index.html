@@ -81,6 +81,17 @@ permalink: /
       </ul>
     </section>
 
+    <section id="education" class="section">
+      <h2>Education</h2>
+      {% for school in resume.education %}
+      {% if school.studyType %}
+      <div class="text-small">{{ school.endDate }}</div>
+      <div>{{ school.institution }}</div>
+      <p class="text-small">{{ school.studyType }}, {{ school.area }}, {{ school.additionalInfo }}</p>
+      {% endif %}
+      {% endfor %}
+    </section>
+
     <section id="projects" class="section">
       <h2>Projects</h2>
       <ul class="project-list">

@@ -6,7 +6,7 @@
     "location": {
       "region": "Remote / Denver, CO"
     },
-    "summary": "Director of Product Management with 10+ years experience leading B2B SaaS teams, delivering high-impact initiatives across government programs, logistics, and enterprise integrations. Proven track record scaling products from startup to enterprise with measurable revenue impact."
+    "summary": "Director of Product Management with 10+ years in product management across martech, logistics, real estate, and govtech. I take B2B SaaS products from zero to one, then build the teams and systems to scale them."
   },
   "work": [
     {
@@ -19,10 +19,10 @@
       "highlights": [
         "0-to-1: Launched a home energy rebates product in about 8 months, first to market with the required U.S. Department of Energy integration, and grew it to seven-figure ARR across several states",
         "New markets: Led expansion from housing vouchers into multifamily and public housing, and delivered major HUD rule changes (HOTMA, NSPIRE)",
-        "Pricing and go-to-market: Set pricing and packaging for an e-signature add-on and trained Sales, Marketing, and Customer Success on it",
-        "Customer discovery: Turned one client's requests into a signed contract for features other customers can use, and combined loan needs from six customers into one shared roadmap",
-        "AI workflow: Cut idea-to-prototype time from about two weeks to a few hours with Granola, Claude, and Lovable, with expert and customer review",
-        "Leadership: Managed up to 5 PMs, hired three, promoted two, created career levels, and chaired Product Council with executives and investors",
+        "Pricing and go-to-market: Designed pricing for an affordable housing pilot and set up a cross-functional launch process with Product, Engineering, Marketing, Training, and Support",
+        "Customer discovery: Turned one client's requests into a signed contract for features other customers can use, and combined loan needs from six customers into one roadmap",
+        "AI workflow: Cut idea-to-prototype time from about two weeks to a few hours with Granola, Claude, and Lovable. Experts and customers still review the output",
+        "People leadership: Managed up to 5 PMs, hired three, promoted two, created career levels, and chaired Product Council with executives and investors",
         "Platform: Oversaw a migration of hundreds of customers to a new portal in about two months with zero rollbacks"
       ]
     },
@@ -92,8 +92,8 @@
   "education": [
     {
       "institution": "University of Denver, Daniels College of Business",
-      "area": "Business Information Technology and Analytics",
-      "studyType": "B.A.",
+      "area": "Business Information Technology",
+      "studyType": "Bachelor of Science in Business Administration (BSBA)",
       "endDate": "2013",
       "additionalInfo": "Minor in Statistics"
     },
@@ -111,6 +111,7 @@
         "Product Roadmapping",
         "0-to-1 Product Development",
         "Team Leadership",
+        "People Management",
         "Customer Discovery",
         "Prioritization",
         "Pricing and Packaging",

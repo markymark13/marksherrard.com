@@ -15,15 +15,13 @@ permalink: /
     <section id="about" class="section">
       <h2>Hi, I'm Mark</h2>
       <p>
-        I'm a passionate Product Management leader with 10+ years scaling products across government programs,
-        logistics, and enterprise B2B SaaS. I've been the first PM at a startup that grew from 12 to 600+ employees, built
-        systems handling 300K+ orders, and recently created the Department of Energy Home Energy Rebates Program enabling $218M+ in active
-        rebates.
+        I take B2B SaaS products from zero to one, then build the teams and systems to scale them. I have 10+ years in
+        product management across martech, logistics, real estate, and govtech.
       </p>
       <p>
-        I specialize in transforming complex technical challenges into scalable business solutions from federal
-        compliance and API integrations to supply chain optimization. My data driven approach delivers measurable
-        results while fostering team growth and cross-functional collaboration.
+        I'm Director of Product Management at Neighborly Software, where I launched a home energy rebates product from
+        scratch and led our expansion into affordable housing. Earlier, I was the first product manager at Sendoso, which
+        grew from 12 to 600+ employees.
       </p>
       <p>
         I'm also a huge SF Giants fan, 49ers fan, University of Denver alum, retired outfielder for The Dingers,
@@ -71,11 +69,13 @@ permalink: /
           {% if job.summary %}
           <p>{{ job.summary }}</p>
           {% endif %}
+          {% if job.highlights.size > 0 %}
           <ul>
             {% for item in job.highlights %}
             <li>{{ item }}</li>
             {% endfor %}
           </ul>
+          {% endif %}
         </li>
         {% endfor %}
       </ul>

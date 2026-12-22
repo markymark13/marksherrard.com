@@ -13,66 +13,57 @@
     {
       "name": "Neighborly Software",
       "website": "https://www.neighborlysoftware.com",
-      "position": "Director, Product Management (promoted from Sr. Product Manager)",
+      "position": "Director of Product Management (promoted from Senior Product Manager)",
       "startDate": "2024",
       "endDate": "present",
-      "summary": "Built entire DOE Home Energy Rebates Program from ground up, managing technical PNNL API integration and state compliance requirements. Promoted to lead team of 4 product managers driving strategic initiatives.",
+      "summary": "Lead product strategy and the portfolio roadmap for an enterprise B2B SaaS platform used by hundreds of public-sector customers.",
       "highlights": [
-        "Built complete DOE Home Energy Rebates Program enabling $218M in active rebates and $5M ARR growth",
-        "Managed technically complex PNNL API integration and state-specific program requirements compliance",
-        "Opened $1B+ pipeline through strategic partnerships with Guidehouse and technical program delivery",
-        "Promoted to lead product team of 4 PMs, accelerating delivery and increasing internal visibility",
-        "Drive product council reviews with executives and board members for high-impact initiatives",
-        "Led team delivery of major enterprise projects including IDIS integration, Ingo payments, and re-architecture of Neighborly's core platform to microservices",
-        "Champion quick-win features like e-signatures and document viewers through cross-functional coordination",
-        "Participated closely in expansion to new markets like Housing Choice Vouchers"
+        "0-to-1: Launched a home energy rebates product in about 8 months, first to market with the required U.S. Department of Energy integration, and grew it to seven-figure ARR across several states",
+        "New markets: Led expansion from housing vouchers into multifamily and public housing, and delivered major HUD rule changes (HOTMA, NSPIRE)",
+        "Pricing and go-to-market: Set pricing and packaging for an e-signature add-on and trained Sales, Marketing, and Customer Success on it",
+        "Customer discovery: Turned one client's requests into a signed contract for features other customers can use, and combined loan needs from six customers into one shared roadmap",
+        "AI workflow: Cut idea-to-prototype time from about two weeks to a few hours with Granola, Claude, and Lovable, with expert and customer review",
+        "Leadership: Managed up to 5 PMs, hired three, promoted two, created career levels, and chaired Product Council with executives and investors",
+        "Platform: Oversaw a migration of hundreds of customers to a new portal in about two months with zero rollbacks"
       ]
     },
     {
       "name": "Parade.ai",
       "website": "https://www.parade.ai",
-      "position": "Sr. Product Manager",
+      "position": "Senior Product Manager",
       "startDate": "2022",
       "endDate": "2023",
-      "summary": "Defined integration and onboarding roadmap to accelerate customer time-to-value. Improved business processes through data-driven approaches and API reliability enhancements.",
+      "summary": "Owned the integration and customer onboarding roadmap for a freight logistics SaaS platform.",
       "highlights": [
-        "Decreased average customer onboarding time by 40 days through process optimization",
-        "Assisted 80+ customer onboardings generating $2.3M+ in company revenue",
-        "Increased TMS integration reliability by prioritizing API, RPA, and cloud infrastructure improvements",
-        "Managed and documented custom implementations for complex customer configurations",
-        "Partnered with engineering teams to deliver scalable solutions across client base"
+        "Cut average customer onboarding time by about 40 days and supported 80+ customer onboardings",
+        "Improved integration reliability by prioritizing recurring customer issues and working with engineering on scalable API, RPA, and SFTP fixes"
       ]
     },
     {
       "name": "Sendoso",
       "website": "https://www.sendoso.com",
-      "position": "Sr. Product Manager (promoted from Product Manager II)",
+      "position": "Senior Product Manager (promoted from Product Manager II)",
       "startDate": "2018",
       "endDate": "2022",
-      "summary": "First Product Manager at Sendoso, led strategic direction of logistics and fulfillment software during rapid company scaling from 12 to 600+ employees and $0 to $150M+ funding.",
+      "summary": "First product manager at a B2B SaaS company that grew from 12 to 600+ employees and raised $150M+.",
       "highlights": [
-        "Developed proprietary order management system integrating 300K+ orders across domestic and international warehouses",
-        "Reduced average warehouse SLA time-to-ship from 3.1 to 1.79 days, contributing to $7.8M+ in customer platform spend",
-        "Implemented enterprise-grade WMS using SFTP, API, and XML integrations with comprehensive training and documentation",
-        "Created Universal Products feature decreasing average time to first send by 33%",
-        "Integrated Shopify Checkout API enabling $8M+ in additional third-party product fulfillment",
-        "Completed 750+ Jira stories, tasks, and bugs while managing overseas engineering teams"
+        "Led development of an order management system connecting domestic and international warehouses, handling 300K+ orders and cutting average time-to-ship by about 40%",
+        "Launched an enterprise warehouse management system, integrated through API, SFTP, and XML",
+        "Launched a feature that cut customers' average time to first send by about a third",
+        "Integrated Shopify checkout for end-to-end fulfillment of third-party products"
       ]
     },
     {
-      "name": "Brightfunnel",
+      "name": "BrightFunnel",
       "acquiredBy": "Terminus",
       "website": "https://www.brightfunnel.com",
       "position": "Solutions Architect Team Lead",
       "startDate": "2016",
-      "endDate": "2018",
-      "summary": "Led customer implementation team and reduced deployment timelines by 67%. Managed technical solutions architecture and pre-sales engineering for marketing attribution platform.",
+      "endDate": "2017",
+      "summary": "Led the solutions architecture team for a B2B marketing analytics platform.",
       "highlights": [
-        "Delivered 100+ successful implementations while reducing average time from 90 to 30 days",
-        "Built custom configurations using SQL, JSON, and Salesforce expertise for complex client requirements",
-        "Provided pre-sales engineering and solution architecture in customer meetings",
-        "Managed team of customer success engineers responsible for technical assistance and support",
-        "Performed data analysis providing value-add insights that drove product development decisions"
+        "Delivered 100+ implementations and cut average implementation time from 90 to 30 days",
+        "Used SQL and customer data to solve problems and shape product decisions"
       ]
     },
     {
@@ -82,14 +73,10 @@
       "position": "Product Manager II",
       "startDate": "2014",
       "endDate": "2016",
-      "summary": "Designed and implemented resident portal serving 10K+ monthly users with 110% usage increase. Managed development team and Salesforce platform for 500+ users.",
+      "summary": "Launched a resident portal used by 10,000+ people a month.",
       "highlights": [
-        "Built best-in-industry web portal using Bootstrap, JavaScript, HTML5, CSS3, and Salesforce Communities",
-        "Increased resident portal usage by 110% through enhanced user experience and functionality",
-        "Integrated dual Single Sign-On providers for seamless payments and rewards redemption",
-        "Created custom Waypoint Reward Points platform for resident engagement",
-        "Managed 6 developers (5 offshore, 1 in-house) completing 50+ revenue-related projects",
-        "Administered Salesforce platform with 500+ users, 242 custom objects, 1,643 Apex classes, and 278 triggers"
+        "Raised usage more than 110% over the previous portal",
+        "Managed six developers and completed 50+ revenue-related projects"
       ]
     },
     {
@@ -99,11 +86,8 @@
       "position": "Business Operations Analyst",
       "startDate": "2013",
       "endDate": "2014",
-      "summary": "Analyzed business operations and supported data-driven decision making during early career development at sales intelligence platform.",
-      "highlights": [
-        "Supported business operations analysis and process optimization",
-        "Contributed to data-driven insights for operational improvements"
-      ]
+      "summary": "Managed Salesforce, sales commissions, and billing for a B2B software company.",
+      "highlights": []
     }
   ],
   "education": [
@@ -122,60 +106,46 @@
   ],
   "skills": [
     {
+      "name": "Product & Leadership",
+      "keywords": [
+        "Product Strategy",
+        "Product Roadmapping",
+        "0-to-1 Product Development",
+        "Team Leadership",
+        "Customer Discovery",
+        "Prioritization",
+        "Pricing and Packaging",
+        "Go-to-Market",
+        "Product Operations",
+        "Stakeholder Management",
+        "Enterprise SaaS",
+        "Regulatory Compliance"
+      ]
+    },
+    {
       "name": "Technical",
       "keywords": [
+        "API Products",
+        "AI Prototyping",
         "SQL",
-        "PHP",
-        "HTML",
-        "CSS",
         "SFTP",
         "XML",
         "JSON",
-        "API",
-        "Database Architectures",
-        "ERD",
-        "Agile Methodologies",
-        "PNNL Integration",
-        "e-Signature Implementation"
+        "RPA",
+        "Agile"
       ]
     },
     {
       "name": "Tools",
       "keywords": [
-        "Metabase",
-        "ChatGPT",
-        "Salesforce.com",
-        "Koerber Highjump WMS",
-        "Marketo",
+        "Claude",
+        "Lovable",
+        "Granola",
         "Jira",
+        "Salesforce",
         "Shopify",
-        "Zendesk",
-        "Slack",
-        "GitHub",
-        "Asana",
-        "Pivotal Tracker",
-        "Microsoft Office",
-        "TMS",
-        "Google Cloud Platform",
-        "RPA"
-      ]
-    },
-    {
-      "name": "Product & Leadership",
-      "keywords": [
-        "Product Strategy",
-        "Roadmap Development",
-        "SaaS Implementations & Onboarding",
-        "Government-Funded Programs (HUD, CDBG, Section 8, DOE)",
-        "Regulatory Compliance",
-        "Logistics",
-        "Fulfillment",
-        "Supply Chain",
-        "Data Analysis",
-        "Professional Services",
-        "Customer Success",
-        "Leadership",
-        "Cross-Functional Collaboration"
+        "Metabase",
+        "GitHub"
       ]
     }
   ]

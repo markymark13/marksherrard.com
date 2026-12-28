@@ -2,7 +2,7 @@
   {
     "website": "https://sherrardcards.com",
     "title": "Sherrard Cards",
-    "description": "My sports and trading card site. I built the app behind it: I photograph a card, AI identifies it, and anything it isn't sure about gets flagged for me to review.",
+    "description": "My sports and trading card site. I built the AI app behind it with Claude Code. It identifies and prices cards from photos. I set up evals that checked about 10,000 AI answers and corrected about 1 in 6.",
     "active": true
   },
   {

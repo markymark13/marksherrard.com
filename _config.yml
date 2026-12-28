@@ -19,9 +19,9 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Mark Sherrard
-tagline: Director of Product Management, B2B SaaS
+tagline: Director of Product Management, AI and B2B SaaS
 email: mark@marksherrard.com
-description: Director of Product Management with 10+ years building and scaling B2B SaaS products across martech, logistics, real estate, and govtech.
+description: Director of Product Management who builds with AI. 10+ years in product management across martech, logistics, real estate, and govtech.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://www.marksherrard.com" # the base hostname & protocol for your site
 twitter_username: marksherrard

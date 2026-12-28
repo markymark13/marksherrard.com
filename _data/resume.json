@@ -6,7 +6,7 @@
     "location": {
       "region": "Remote / Denver, CO"
     },
-    "summary": "Director of Product Management with 10+ years in product management across martech, logistics, real estate, and govtech. I take B2B SaaS products from zero to one, then build the teams and systems to scale them."
+    "summary": "Director of Product Management who builds with AI. 10+ years in product management across martech, logistics, real estate, and govtech. I take B2B SaaS products from zero to one, then build the teams and systems to scale them."
   },
   "work": [
     {
@@ -18,10 +18,10 @@
       "summary": "Lead product strategy and the portfolio roadmap for an enterprise B2B SaaS platform used by hundreds of public-sector customers.",
       "highlights": [
         "0-to-1: Launched a home energy rebates product in about 8 months, first to market with the required U.S. Department of Energy integration, and grew it to seven-figure ARR across several states",
-        "New markets: Led expansion from housing vouchers into multifamily and public housing, and delivered major HUD rule changes (HOTMA, NSPIRE)",
+        "AI workflow: Cut idea-to-prototype time from about two weeks to a few hours with Granola, Claude, and Lovable. Built a proof of concept on my own in 1 to 2 weeks and trained the affordable housing team. Also use AI for RFP gap analysis and HUD form mapping, with expert review",
+        "New markets: Led affordable housing expansion from housing vouchers into multifamily and public housing, and delivered major HUD rule changes (HOTMA, NSPIRE)",
         "Pricing and go-to-market: Designed pricing for an affordable housing pilot, held off on pricing a new feature until usage data supported it, and set up a cross-functional launch process with Product, Engineering, Marketing, Training, and Support",
         "Customer discovery: Turned one client's requests into a signed contract for features other customers can use, and combined loan needs from six customers into one roadmap",
-        "AI workflow: Cut idea-to-prototype time from about two weeks to a few hours with Granola, Claude, and Lovable. Trained the affordable housing team. Also use AI for RFP gap analysis and HUD form mapping, with expert review",
         "People leadership: Managed up to 5 PMs, hired three, promoted two, created career levels, and chaired Product Council with executives and investors",
         "Platform and adoption: Oversaw a migration of hundreds of customers to a new portal in about two months with zero rollbacks. Leading a 2027 shift to count features as done only when customers use them"
       ]
@@ -113,6 +113,7 @@
         "Team Leadership",
         "People Management",
         "Customer Discovery",
+        "Competitive Analysis",
         "Prioritization",
         "Pricing and Packaging",
         "Go-to-Market",
@@ -125,9 +126,12 @@
     {
       "name": "Technical",
       "keywords": [
-        "API Products",
         "AI Prototyping",
+        "AI Evals",
+        "Context Engineering",
+        "Model Selection",
         "Generative AI",
+        "API Products",
         "SQL",
         "SFTP",
         "XML",
@@ -140,6 +144,7 @@
       "name": "Tools",
       "keywords": [
         "Claude",
+        "Claude Code",
         "Lovable",
         "Granola",
         "Jira",

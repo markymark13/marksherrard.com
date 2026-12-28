@@ -1,5 +1,11 @@
 [
   {
+    "website": "https://sherrardcards.com",
+    "title": "Sherrard Cards",
+    "description": "My sports and trading card site. I built the app behind it: I photograph a card, AI identifies it, and anything it isn't sure about gets flagged for me to review.",
+    "active": true
+  },
+  {
     "website": "https://elizabethroseflorals.com",
     "title": "Elizabeth Rose Florals",
     "description": "A wedding and event florist based in Colorado, specializes in creating stunning floral arrangements for weddings and events.",
